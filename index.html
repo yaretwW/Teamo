@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Para Ti 💕</title>
+
+<style>
+body {
+    background-color: #ffccd5;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    margin-top: 100px;
+}
+
+h1 {
+    font-size: 40px;
+    color: #d63384;
+}
+
+button {
+    font-size: 20px;
+    padding: 15px 30px;
+    margin: 20px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#btnSi {
+    background-color: #ff4d6d;
+    color: white;
+}
+
+#btnNo {
+    background-color: #6c757d;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<h1>¿Quieres ser mi San Valentín? 💘</h1>
+
+<button id="btnSi" onclick="responderSi()">Sí 💖</button>
+<button id="btnNo" onclick="responderNo()">No 😢</button>
+
+<script>
+let tamaño = 20;
+
+function responderSi() {
+    alert("Sabía que dirías que sí 😍💞");
+}
+
+function responderNo() {
+    tamaño += 10;
+    document.getElementById("btnSi").style.fontSize = tamaño + "px";
+    document.getElementById("btnNo").style.display = "none";
+}
+</script>
+
+</body>
+</html>
